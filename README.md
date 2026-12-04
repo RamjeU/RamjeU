@@ -2,7 +2,7 @@
 
 **Final-year Computer Science and Integrated Science student at Western University** · former Junior Analyst at Ontario's Independent Electricity System Operator (IESO)
 
-I build data-heavy software that people can trust: tools that keep their sources attached, check their own integrity, and explain how they reached an answer. I'm looking for full-time roles in software, data, or energy markets starting **May 2027**.
+I build data-heavy software that people can trust: tools that keep their sources attached, check their own integrity, and explain how they reached an answer. I'm looking for full-time or Summer 2027 intern roles in software, data, or energy markets starting **April 2027**.
 
 ## 🔭 Right now
 
@@ -14,12 +14,12 @@ I build data-heavy software that people can trust: tools that keep their sources
 
 | Project | What it is | Built with |
 | --- | --- | --- |
+| [**Ontario Grid MCP**](https://github.com/RamjeU/ontario-grid-mcp) | An MCP server that lets AI assistants like Claude answer questions about Ontario's grid from IESO public data: live demand and price, hourly demand, generation mix with carbon intensity, and peak search. Read-only tools that keep missing data empty, label every answer in market time, and only accept dates and numbers, never URLs. | Python, Model Context Protocol, httpx, defusedxml, pytest, GitHub Actions |
 | [**Ontario Grid Watch**](https://github.com/RamjeU/ontario-grid-watch) | A live dashboard of Ontario's electricity demand, price and supply mix. An ASP.NET Core service ingests the IESO's public reports into SQL Server and serves a REST API with SignalR live updates, plus an estimate of carbon intensity. Tested in CI against a real SQL Server, with Azure infrastructure as code. | C#, .NET 10, ASP.NET Core, EF Core, SQL Server, SignalR, React, TypeScript, Docker |
 | [**Marvel Dynamics**](https://github.com/RamjeU/marvel-dynamics) · [live demo](https://ramjeu.github.io/marvel-dynamics) | An open database and interactive graph of Marvel character relationships across continuities. Includes a year scrubber, a degrees-of-separation finder, and a source cited for every turning point. | Python, FastAPI, SQLAlchemy, React, Vite, GitHub Actions |
 | [**Chronicle**](https://github.com/RamjeU/chronicle) | A 3D globe and timeline of human history. It answers "could these two people have known each other?" using interval algebra over a sourced contact graph. | TypeScript, React, Three.js, Vite |
 | [**Stock Analysis Tool**](https://github.com/RamjeU/Stock-Analysis-Tool) | A Streamlit app for analysing and comparing stocks: technical indicators, risk metrics, five ML models scored by leak-free walk-forward validation, a cost-aware strategy backtest, and Monte Carlo simulation. | Python, Streamlit, Plotly, scikit-learn, pandas |
 | [**Ask Your Data**](https://github.com/RamjeU/ask-your-data) | A private RAG app for chatting with your PDFs. Runs Llama 3.2 fully on-device, and every answer cites its source page. | Python, LangChain, PostgreSQL/pgvector, FastAPI, Streamlit, Docker |
-| [**AI Personal Trainer**](https://github.com/RamjeU/AI-Personal-Trainer) | A real-time computer vision coach that tracks both arms, counts reps, and flags poor form. | Python, OpenCV, MediaPipe, NumPy |
 | [**PDF Tool Pro**](https://github.com/RamjeU/PDF-Tool-Pro) | A local desktop app to merge, split, and rotate PDFs and convert images, with no uploads. | Python, PyQt5, PyMuPDF, Pillow |
 
 ## 🔧 Tech I use
@@ -40,6 +40,7 @@ I build data-heavy software that people can trust: tools that keep their sources
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Three.js](https://img.shields.io/badge/-Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![MCP](https://img.shields.io/badge/-MCP-000000?style=flat-square&logo=anthropic&logoColor=white)
 ![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
