@@ -2,7 +2,7 @@
 
 **Final-year Computer Science and Integrated Science student at Western University** · former Junior Analyst at Ontario's Independent Electricity System Operator (IESO)
 
-I build data-heavy software that people can trust: tools that keep their sources attached, check their own integrity, and explain how they reached an answer. I'm looking for full-time or Summer 2027 intern roles in software, data, or energy markets starting **April 2027**.
+I build data-heavy software that people can trust: tools that keep their sources attached, check their own integrity, and explain how they reached an answer. I'm looking for full-time or Summer 2027 intern roles in software, data, or energy markets starting **May 2027**.
 
 ## 🔭 Right now
 
